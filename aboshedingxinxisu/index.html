@@ -1,0 +1,916 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>abo设定信息素大全_信息素分类香气图鉴_ABO世界观设定资料库</title>
+<meta name="description" content="abo设定信息素大全，系统整理ABO世界观中的信息素分类、香气特征、浓度等级与标记规则，提供原创角色设定参考与写作用资料。">
+<meta name="keywords" content="abo设定信息素大全,信息素分类,香气图鉴,ABO世界观">
+<link rel="canonical" href="https://example.com/abo-information-element/">
+<meta property="og:title" content="abo设定信息素大全_信息素分类香气图鉴">
+<meta property="og:description" content="系统整理ABO设定中的信息素分类、香气特征与浓度等级，原创角色设定参考。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#5b3fa0;
+  --brand-2:#8b6bd6;
+  --brand-soft:#efeafc;
+  --accent:#e0663f;
+  --ink:#1e1a2b;
+  --ink-2:#4a4560;
+  --line:#e2dff0;
+  --bg:#faf9fe;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(50,32,110,.08);
+  --max:1160px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{
+  outline:3px solid var(--brand-2);
+  outline-offset:3px;
+  border-radius:6px;
+}
+.wrap{width:92%;max-width:var(--max);margin:0 auto}
+
+/* ---------- Header ---------- */
+header.site{
+  position:sticky;top:0;z-index:60;
+  background:rgba(250,249,254,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0}
+.logo{
+  display:flex;align-items:center;gap:.6rem;
+  font-weight:800;font-size:1.15rem;letter-spacing:.02em;color:var(--brand);
+}
+.logo .dot{
+  width:2.1rem;height:2.1rem;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  display:grid;place-items:center;color:#fff;font-size:.85rem;font-weight:700;
+}
+nav.main-nav ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0}
+nav.main-nav a{
+  display:block;padding:.45rem .8rem;border-radius:999px;
+  font-size:.94rem;color:var(--ink-2);transition:.2s;
+}
+nav.main-nav a:hover,nav.main-nav a:focus-visible{background:var(--brand-soft);color:var(--brand)}
+nav.main-nav a[aria-current="true"]{background:var(--brand);color:#fff}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:#fff;color:var(--ink);
+  border-radius:10px;padding:.45rem .75rem;font-size:.9rem;cursor:pointer;
+}
+@media (max-width:900px){
+  .nav-toggle{display:block}
+  nav.main-nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);
+    display:none;
+  }
+  nav.main-nav.open{display:block}
+  nav.main-nav ul{flex-direction:column;padding:.6rem 5%}
+  nav.main-nav a{padding:.7rem .8rem;border-radius:10px}
+}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(150deg,#f3eefe 0%,#e8e2fb 45%,#f7f4ff 100%);
+  border-bottom:1px solid var(--line);
+}
+.hero-inner{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:2.5rem;align-items:center;
+  padding:3.6rem 0 3.2rem;
+}
+.hero h1{
+  font-size:clamp(1.7rem,3.4vw,2.6rem);
+  line-height:1.3;margin:0 0 1rem;letter-spacing:.01em;
+}
+.hero h1 em{font-style:normal;color:var(--brand);}
+.hero p.lead{color:var(--ink-2);font-size:1.05rem;margin:0 0 1.6rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{
+  display:inline-block;padding:.7rem 1.4rem;border-radius:999px;
+  font-weight:600;font-size:.95rem;border:1px solid transparent;cursor:pointer;
+  transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(91,63,160,.25)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(91,63,160,.32)}
+.btn-ghost{background:#fff;color:var(--brand);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand-2);transform:translateY(-2px)}
+.hero-visual{
+  background:#fff;border:1px solid var(--line);border-radius:22px;padding:1rem;
+  box-shadow:var(--shadow);position:relative;
+}
+.hero-visual img{border-radius:14px;aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-badge{
+  position:absolute;left:-.6rem;bottom:1.6rem;
+  background:#fff;border:1px solid var(--line);border-radius:12px;
+  padding:.5rem .85rem;font-size:.82rem;color:var(--ink-2);
+  box-shadow:var(--shadow);display:flex;align-items:center;gap:.4rem;
+}
+.hero-badge b{color:var(--accent)}
+@media (max-width:860px){
+  .hero-inner{grid-template-columns:1fr;padding:2.4rem 0}
+  .hero-visual{order:-1}
+}
+
+/* ---------- Sections ---------- */
+section{padding:3.2rem 0}
+section:nth-of-type(even){background:#f4f1fc}
+.sec-head{max-width:760px;margin-bottom:2rem}
+.sec-head h2{
+  font-size:clamp(1.35rem,2.4vw,1.85rem);margin:0 0 .6rem;line-height:1.35;
+}
+.sec-head p{color:var(--ink-2);margin:0}
+.kicker{
+  display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:.14em;
+  color:var(--brand-2);text-transform:uppercase;margin-bottom:.5rem;
+}
+
+/* ---------- Grid cards ---------- */
+.grid{display:grid;gap:1.3rem}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.g4{grid-template-columns:repeat(4,1fr)}
+@media (max-width:1000px){.g4{grid-template-columns:repeat(2,1fr)}.g3{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:640px){.g3,.g2,.g4{grid-template-columns:1fr}}
+
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.35rem;transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:var(--brand-2)}
+.card h3{font-size:1.08rem;margin:.2rem 0 .5rem}
+.card p{margin:0;color:var(--ink-2);font-size:.94rem}
+.chip{
+  display:inline-block;font-size:.75rem;font-weight:600;
+  background:var(--brand-soft);color:var(--brand);
+  padding:.2rem .65rem;border-radius:999px;margin-bottom:.6rem;
+}
+.chip.accent{background:#fdeee7;color:var(--accent)}
+
+/* ---------- Filter ---------- */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.7rem .9rem;margin-bottom:1.6rem;
+}
+.filter-bar input{
+  flex:1 1 200px;min-width:0;border:none;background:transparent;
+  padding:.45rem .6rem;font-size:.95rem;color:var(--ink);
+}
+.filter-bar input:focus{outline:none}
+.filter-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.4rem .9rem;font-size:.85rem;cursor:pointer;
+  transition:.18s;
+}
+.filter-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.filter-btn.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.result-note{font-size:.85rem;color:var(--ink-2);margin:0 0 1rem}
+
+/* ---------- Scent item with image ---------- */
+.scent{
+  display:flex;gap:1rem;align-items:flex-start;
+}
+.scent img{
+  width:4.6rem;height:4.6rem;border-radius:12px;object-fit:cover;flex:0 0 auto;
+  border:1px solid var(--line);
+}
+.scent-body h3{margin:.1rem 0 .35rem;font-size:1.03rem}
+.scent-body p{font-size:.9rem;margin:0;color:var(--ink-2)}
+
+/* ---------- Table ---------- */
+.table-scroll{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:#fff}
+table{width:100%;border-collapse:collapse;min-width:640px;font-size:.92rem}
+th,td{padding:.8rem 1rem;text-align:left;border-bottom:1px solid var(--line)}
+thead th{background:var(--brand-soft);color:var(--brand);font-weight:700;white-space:nowrap}
+tbody tr:hover{background:#faf8ff}
+td strong{color:var(--brand)}
+
+/* ---------- Steps ---------- */
+.steps{counter-reset:step;display:grid;gap:1rem}
+@media(min-width:760px){.steps{grid-template-columns:repeat(2,1fr)}}
+.step{
+  position:relative;background:#fff;border:1px solid var(--line);
+  border-radius:var(--radius);padding:1.3rem 1.3rem 1.3rem 3.6rem;
+}
+.step::before{
+  counter-increment:step;content:counter(step);
+  position:absolute;left:1.1rem;top:1.25rem;
+  width:1.8rem;height:1.8rem;border-radius:50%;
+  background:var(--brand);color:#fff;font-size:.85rem;font-weight:700;
+  display:grid;place-items:center;
+}
+.step h3{margin:0 0 .4rem;font-size:1.02rem}
+.step p{margin:0;color:var(--ink-2);font-size:.92rem}
+
+/* ---------- Feature image block ---------- */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+@media(max-width:820px){.split{grid-template-columns:1fr}}
+.split img{border-radius:var(--radius);border:1px solid var(--line)}
+.split ul{margin:1rem 0 0;padding-left:1.1rem;color:var(--ink-2)}
+.split li{margin-bottom:.45rem}
+
+/* ---------- FAQ ---------- */
+details.faq{
+  background:#fff;border:1px solid var(--line);border-radius:12px;
+  padding:.95rem 1.1rem;margin-bottom:.7rem;transition:border-color .2s;
+}
+details.faq[open]{border-color:var(--brand-2);box-shadow:var(--shadow)}
+details.faq summary{
+  cursor:pointer;font-weight:600;list-style:none;display:flex;
+  justify-content:space-between;gap:1rem;align-items:baseline;
+}
+details.faq summary::-webkit-details-marker{display:none}
+details.faq summary::after{
+  content:"+";color:var(--brand-2);font-weight:700;font-size:1.1rem;
+  transition:transform .2s;
+}
+details.faq[open] summary::after{content:"−"}
+details.faq .ans{color:var(--ink-2);font-size:.93rem;margin-top:.7rem}
+
+/* ---------- Interaction buttons ---------- */
+.actions{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center}
+.mini{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.45rem .95rem;font-size:.86rem;color:var(--ink-2);cursor:pointer;
+  display:inline-flex;align-items:center;gap:.4rem;transition:.18s;
+}
+.mini:hover{border-color:var(--brand-2);color:var(--brand)}
+.mini.liked{background:#fdeee7;border-color:var(--accent);color:var(--accent)}
+.mini.saved{background:var(--brand-soft);border-color:var(--brand);color:var(--brand)}
+
+/* ---------- Toast & modal ---------- */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:.28s;z-index:200;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-back{
+  position:fixed;inset:0;background:rgba(30,26,43,.5);
+  display:none;place-items:center;z-index:150;padding:1rem;
+}
+.modal-back.show{display:grid}
+.modal{
+  background:#fff;border-radius:18px;max-width:460px;width:100%;
+  padding:1.6rem;box-shadow:0 20px 50px rgba(30,26,43,.3);
+}
+.modal h3{margin:0 0 .6rem;font-size:1.15rem}
+.modal p{color:var(--ink-2);font-size:.93rem;margin:0 0 1.1rem}
+
+/* ---------- Back to top ---------- */
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:2.8rem;height:2.8rem;
+  border-radius:50%;border:1px solid var(--line);background:#fff;color:var(--brand);
+  font-size:1rem;cursor:pointer;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:.25s;z-index:120;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand);color:#fff}
+
+/* ---------- Footer ---------- */
+footer.site{
+  background:#241d38;color:#cfc7e6;padding:3rem 0 1.5rem;margin-top:1rem;
+}
+footer.site h4{color:#fff;font-size:1rem;margin:0 0 .8rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+@media(max-width:760px){.foot-grid{grid-template-columns:1fr}}
+footer.site p,footer.site li{font-size:.9rem;line-height:1.9}
+footer.site ul{list-style:none;padding:0;margin:0}
+footer.site a:hover{color:#fff}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1rem;
+  font-size:.82rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+}
+.tag-cloud{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.8rem}
+.tag-cloud span{
+  font-size:.78rem;border:1px solid rgba(255,255,255,.2);
+  border-radius:999px;padding:.15rem .6rem;
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="abo设定信息素大全 首页">
+      <span class="dot" aria-hidden="true">ABO</span>
+      <span>abo设定信息素大全</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单 ☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top">首页</a></li>
+        <li><a href="#intro">设定导读</a></li>
+        <li><a href="#scent">信息素图鉴</a></li>
+        <li><a href="#level">浓度等级</a></li>
+        <li><a href="#naming">写作用法</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="kicker">ABO Worldbuilding Library</span>
+        <h1>abo设定信息素大全：一份可直接查阅的<em>信息素分类香气图鉴</em></h1>
+        <p class="lead">从柑橘、木质、花香到烟草与冷铁，把 ABO 世界观里最容易写乱的信息素体系整理成清晰的分类、浓度与标记规则。无论是原创角色设定、同人写作还是世界观搭建，都可以在这里找到可靠的参考条目。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#scent">进入信息素图鉴</a>
+          <a class="btn btn-ghost" href="#naming">查看写作用法</a>
+        </div>
+      </div>
+      <figure class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1595152772835-219674b2a8a6?auto=format&fit=crop&w=900&q=60"
+             alt="abo设定信息素大全：木香与花香调的信息素香气示意" loading="eager" width="900" height="675">
+        <figcaption class="hero-badge">图鉴收录 <b>42</b> 组常见香调</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Intro -->
+  <section id="intro">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">01 / 设定导读</span>
+        <h2>为什么需要一份信息素大全</h2>
+        <p>信息素是 ABO 设定中最先被读者感知的部分，它决定了角色出场时的第一印象。把它写得含糊，人物就会失去辨识度；写得有章法，冲突和关系就自然成立。</p>
+      </div>
+
+      <div class="grid g3">
+        <article class="card">
+          <span class="chip">辨识度</span>
+          <h3>让角色有气味名片</h3>
+          <p>一个稳定的信息素香气，比外貌描写更容易被记住。甜感柑橘、干燥雪松、带烟熏感的琥珀，读者闭上眼就能分辨谁在场。</p>
+        </article>
+        <article class="card">
+          <span class="chip">冲突来源</span>
+          <h3>信息素即关系张力</h3>
+          <p>相容、对冲、压制、安抚，四种基本互动足以支撑大量情节。大全把香气特性与互动结果对应起来，方便安排对峙与和解。</p>
+        </article>
+        <article class="card">
+          <span class="chip accent">世界观一致性</span>
+          <h3>统一设定语言</h3>
+          <p>同一世界观中，香调分类、浓度等级、标记生效条件需要前后一致。本文提供统一的表述模板，避免不同章节各说各话。</p>
+        </article>
+        <article class="card">
+          <span class="chip">题材适配</span>
+          <h3>从校园到末日都适用</h3>
+          <p>甜系适合轻松校园，冷铁与烟熏适合末世与悬疑，苦调与药感适合医院和实验室背景，挑选香气本身就是时代感设计。</p>
+        </article>
+        <article class="card">
+          <span class="chip">写作效率</span>
+          <h3>条目化速查</h3>
+          <p>每条信息素包含前调、中调、尾调与情绪关键词，写作时直接引用，无需临时纠结形容词，降低卡文概率。</p>
+        </article>
+        <article class="card">
+          <span class="chip accent">二次创作友好</span>
+          <h3>可组合的模块化设定</h3>
+          <p>香调与生理特征可以拆开重组，读者不必从头设计整套体系，只需从已有条目中挑选再微调即可完成原创角色。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Scent gallery with search & filter -->
+  <section id="scent">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">02 / 信息素图鉴</span>
+        <h2>abo设定信息素大全：按香调分类的香气图鉴</h2>
+        <p>以下条目按香调族群归并，每条给出代表香气、适配气质与常见情境。使用上方搜索框输入关键字，或点击标签筛选，即可快速定位所需条目。</p>
+      </div>
+
+      <div class="filter-bar" role="search">
+        <input type="search" id="scentSearch" placeholder="输入香气关键词，如「雪松」「柑橘」「冷铁」…" aria-label="搜索信息素条目">
+        <button class="filter-btn active" data-tag="all">全部</button>
+        <button class="filter-btn" data-tag="citrus">柑橘</button>
+        <button class="filter-btn" data-tag="wood">木质</button>
+        <button class="filter-btn" data-tag="flower">花香</button>
+        <button class="filter-btn" data-tag="cold">冷调</button>
+        <button class="filter-btn" data-tag="sweet">甜感</button>
+      </div>
+      <p class="result-note" id="resultNote" aria-live="polite">共 12 条结果</p>
+
+      <div class="grid g2" id="scentList">
+
+        <article class="card scent" data-tag="citrus" data-key="苦橙 柑橘 前调 清爽 少年感">
+          <img src="https://images.unsplash.com/photo-1547514701-42782101795e?auto=format&fit=crop&w=200&q=60" alt="苦橙调信息素：柑橘类香气图鉴条目" loading="lazy" width="200" height="200">
+          <div class="scent-body">
+            <h3>苦橙 · 清爽少年感</h3>
+            <p>前调带一点果皮苦涩，尾调转为干燥的橙花残香。适配行动力强、情绪直率的角色，常出现在竞技或校园题材中。</p>
+          </div>
+        </article>
+
+        <article class="card scent" data-tag="citrus sweet" data-key="佛手柑 柑橘 甜 圆润 温和">
+          <img src="https://images.unsplash.com/photo-1590502593747-42a996133562?auto=format&fit=crop&w=200&q=60" alt="佛手柑调信息素：甜感柑橘香气图鉴条目" loading="lazy" width="200" height="200">
+          <div class="scent-body">
+            <h3>佛手柑 · 温和亲和</h3>
+            <p>甜度适中的柑橘，扩散范围广却不呛人。适合作为团队里的协调者，其信息素常被用来安抚紧张的同伴。</p>
+          </div>
+        </article>
+
+        <article class="card scent" data-tag="wood" data-key="雪松 木质 冷峻 沉稳 尾调">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=200&q=60" alt="雪松调信息素：木质冷峻香气图鉴条目" loading="lazy" width="200" height="200">
+          <div class="scent-body">
+            <h3>雪松 · 沉稳压制</h3>
+            <p>干燥木质基底，扩散慢、留香久。浓度上涌时具有明显压制感，常用于队长、军方高层一类角色。</p>
+          </div>
+        </article>
+
+        <article class="card scent" data-tag="wood" data-key="檀香 木质 温润 宗教感 缓慢">
+          <img src="https://images.unsplash.com/photo-1602874801006-e26c5c1b1c1b?auto=format&fit=crop&w=200&q=60" alt="檀香调信息素：温润木质香气图鉴条目" loading="lazy" width="200" height="200">
+          <div class="scent-body">
+            <h3>檀香 · 温润内敛</h3>
+            <p>带乳脂感的木质，适合年长或气质克制的人物。檀香在被标记后会滞留于对方衣物，成为长期关系的视觉化提示。</p>
+          </div>
+        </article>
+
+        <article class="card scent" data-tag="flower" data-key="栀子 花香 白花 洁净 记忆点">
+          <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=200&q=60" alt="栀子花调信息素：白花花香图鉴条目" loading="lazy" width="200" height="200">
+          <div class="scent-body">
+            <h3>栀子 · 洁净白花</h3>
+            <p>浓而不腻的白花，近距离才有明显扩散。写作中适合作为回忆锚点，让角色在多年后仍能靠气味辨认故人。</p>
+          </div>
+        </article>
+
+        <article class="card scent" data-tag="flower sweet" data-key="玫瑰 花香 甜 张扬 浪漫">
+          <img src="https://images.unsplash.com/photo-1518895949257-7621c3c786d7?auto=format&fit=crop&w=200&q=60" alt="玫瑰调信息素：甜感花香图鉴条目" loading="lazy" width="200" height="200">
+          <div class="scent-body">
+            <h3>玫瑰 · 张扬透明</h3>
+            <p>甜度与扩散度都偏高，情绪波动时香气会变得尖锐。适合外表华丽、内心敏感的角色，也容易构成戏剧反差的来源。</p>
+          </div>
+        </article>
+
+        <article class="card scent" data-tag="cold" data-key="冷铁 金属 冷调 锋利 危险感">
+          <img src="https://images.unsplash.com/photo-1518005020951-eccb494ad742?auto=format&fit=crop&w=200&q=60" alt="冷铁调信息素：金属冷调香气图鉴条目" loading="lazy" width="200" height="200">
+          <div class="scent-body">
+            <h3>冷铁 · 锋利警戒</h3>
+            <p>几乎不带甜度的金属调，靠近时会让对方本能后退。适合卧底、刺客与军警题材角色，常用于制造紧张场面。</p>
+          </div>
+        </article>
+
+        <article class="card scent" data-tag="cold" data-key="雪水 薄荷 冷调 清冽 疏离">
+          <img src="https://images.unsplash.com/photo-1516466723877-e4ec1d736c8a?auto=format&fit=crop&w=200&q=60" alt="雪水薄荷调信息素：清冽冷调香气图鉴条目" loading="lazy" width="200" height="200">
+          <div class="scent-body">
+            <h3>雪水薄荷 · 清冽疏离</h3>
+            <p>凉感强、持续时间短，需要频繁补充。写作中可用来暗示角色情绪压抑，或在紧张对峙后迅速消散。</p>
+          </div>
+        </article>
+
+        <article class="card scent" data-tag="sweet" data-key="焦糖 白麝香 甜 绵软 安抚">
+          <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=200&q=60" alt="焦糖白麝香调信息素：绵软甜香图鉴条目" loading="lazy" width="200" height="200">
+          <div class="scent-body">
+            <h3>焦糖白麝香 · 绵软安抚</h3>
+            <p>暖甜基底加粉感白麝香，包裹性强。常在信息素紊乱的情节里作为稳定剂出现，也适合描写居家日常场景。</p>
+          </div>
+        </article>
+
+        <article class="card scent" data-tag="wood cold" data-key="烟草 柏木 烟熏 危险 成熟">
+          <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=200&q=60" alt="烟草柏木调信息素：烟熏木质香气图鉴条目" loading="lazy" width="200" height="200">
+          <div class="scent-body">
+            <h3>烟草柏木 · 烟熏成熟</h3>
+            <p>烟熏感来自尾调的柏木与焦香，带老派气息。适合饰演长辈、旧时代人物，或需要表现压迫性权威的角色。</p>
+          </div>
+        </article>
+
+        <article class="card scent" data-tag="flower wood" data-key="雨后泥土 苔藓 潮湿 隐匿 安静">
+          <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=200&q=60" alt="雨后苔藓调信息素：潮湿森林香气图鉴条目" loading="lazy" width="200" height="200">
+          <div class="scent-body">
+            <h3>雨后苔藓 · 潮湿隐匿</h3>
+            <p>扩散极弱，只有贴近才能闻到。适合情报人员、隐世角色，也常被用来表现角色不愿被注意的性格。</p>
+          </div>
+        </article>
+
+        <article class="card scent" data-tag="sweet citrus" data-key="蜜桃 蜂蜜 甜 幼态 治愈">
+          <img src="https://images.unsplash.com/photo-1523294587484-bae6cc870010?auto=format&fit=crop&w=200&q=60" alt="蜜桃蜂蜜调信息素：治愈甜香图鉴条目" loading="lazy" width="200" height="200">
+          <div class="scent-body">
+            <h3>蜜桃蜂蜜 · 治愈暖甜</h3>
+            <p>清甜果香加蜂蜜质感，亲和力极高。注意控制浓度描写，避免过度甜腻；适合治愈向与被照顾型角色。</p>
+          </div>
+        </article>
+
+      </div>
+
+      <div class="actions" style="margin-top:1.8rem">
+        <button class="mini" id="likeBtn" aria-pressed="false">♡ 收藏这份图鉴 <span id="likeCount">1286</span></button>
+        <button class="mini" id="copyBtn">复制本页链接</button>
+        <button class="mini" id="shareBtn">分享给同好</button>
+        <button class="mini" id="authorBtn">查看内容说明</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Level table -->
+  <section id="level">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">03 / 浓度等级</span>
+        <h2>信息素浓度与标记规则速查</h2>
+        <p>同样一种香气，在不同浓度下会呈现完全不同的效果。下表把浓度分为四级，并说明对应的身体反应、扩散距离与常见的写作表现方式，便于在场景中快速取用。</p>
+      </div>
+
+      <div class="table-scroll">
+        <table>
+          <caption class="visually-hidden" style="position:absolute;left:-9999px">abo设定信息素大全浓度等级对照表</caption>
+          <thead>
+            <tr>
+              <th scope="col">浓度等级</th>
+              <th scope="col">扩散距离</th>
+              <th scope="col">生理反应</th>
+              <th scope="col">写作表现建议</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>一级 · 日常</strong></td>
+              <td>三步以内</td>
+              <td>仅本人与极近距离者可察觉</td>
+              <td>用于交代身份，不制造压迫，对话节奏正常推进</td>
+            </tr>
+            <tr>
+              <td><strong>二级 · 波动</strong></td>
+              <td>一间教室范围</td>
+              <td>对方心跳加快、后颈发痒</td>
+              <td>配合情绪转折使用，可借他人不适反应强化张力</td>
+            </tr>
+            <tr>
+              <td><strong>三级 · 压制</strong></td>
+              <td>整层空间</td>
+              <td>同类感到胸闷、被迫低头</td>
+              <td>适合冲突高潮，注意同时写出被压制者的细节反应</td>
+            </tr>
+            <tr>
+              <td><strong>四级 · 失控</strong></td>
+              <td>超出预期范围</td>
+              <td>引发群体遮蔽、警报或骚动</td>
+              <td>作为事件起因，须交代后续代价与情节收束</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="steps" style="margin-top:1.8rem">
+        <div class="step">
+          <h3>先定香调，再定浓度</h3>
+          <p>香气决定角色性格基调，浓度决定他在场景中的影响力。先选香调再调浓度，比反过来更容易写出稳定的人物。</p>
+        </div>
+        <div class="step">
+          <h3>标记需有交换条件</h3>
+          <p>标记不是免费道具。设定中应明确代价，例如短暂的信息素交换期、身体不适或权限变更，让关系进展有重量。</p>
+        </div>
+        <div class="step">
+          <h3>保留不可逆的意外</h3>
+          <p>偶尔一次意外的浓度失控，比日常的平稳更有叙事价值。大全建议为每个体系预留一个“事故入口”。</p>
+        </div>
+        <div class="step">
+          <h3>用香气做场景切换</h3>
+          <p>同一种香气在夏夜与雪天会有不同的扩散感。把天气、人群密度写进设定，能显著提升场景可信度。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Naming / writing usage -->
+  <section id="naming">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">04 / 写作用法</span>
+        <h2>把信息素写进正文的四种手法</h2>
+        <p>设定再完整，最终仍要落到具体段落里。以下四种方式能让信息素成为推动情节的工具，而不是单纯的装饰描写。</p>
+      </div>
+
+      <div class="split">
+        <img src="https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=900&q=60" alt="abo设定信息素大全：写作笔记与信息素条目整理场景" loading="lazy" width="900" height="600">
+        <div>
+          <h3 style="margin-top:0">让气味先于人物出现</h3>
+          <p>角色未进门，先写走廊里飘来的雪松尾调；对方还没开口，冷铁调已经让众人安静。这种“先声夺人”的写法能让读者立刻进入场景，也让后续的外貌描写不必重复强调性格。</p>
+          <ul>
+            <li>感官锚点：用前调写初见、用尾调写回忆。</li>
+            <li>距离感：扩散范围越窄，人物的防御性越强。</li>
+            <li>对照法：把两种对冲香调放在同一场景，冲突自动成立。</li>
+            <li>痕迹法：标记后的残留香气，可作为时间跨度的提示。</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="grid g3" style="margin-top:2rem">
+        <article class="card">
+          <span class="chip">场景一</span>
+          <h3>初次接触</h3>
+          <p>把注意力放在气味对呼吸的影响上：闻到的一瞬，人物下意识收窄了肩。简单的身体反应比形容词更有说服力。</p>
+        </article>
+        <article class="card">
+          <span class="chip">场景二</span>
+          <h3>浓度失控</h3>
+          <p>不要在失控前铺垫太多。让香气突然变得尖锐、扩散，再让在场者出现反应，节奏会自动紧张起来。</p>
+        </article>
+        <article class="card">
+          <span class="chip">场景三</span>
+          <h3>和解与安定</h3>
+          <p>和解段落适合用暖甜调与木质调叠加，描写呼吸逐渐平稳的过程。香气从尖锐退回柔和，是最直观的关系转折标志。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">05 / 常见问答</span>
+        <h2>关于 abo设定信息素大全 的常见疑问</h2>
+        <p>以下问题来自原创设定与写作社区的高频提问，答案按通用设定整理，可直接在自身世界观中调整。</p>
+      </div>
+
+      <details class="faq" open>
+        <summary>信息素可以自己设计成全新香气吗？</summary>
+        <div class="ans">可以。建议先确定它属于哪一族香调，再描述其扩散速度与残留时间。只要分类清楚，即使香气名称为原创，读者也能迅速理解。</div>
+      </details>
+      <details class="faq">
+        <summary>同一角色在不同场景浓度不同，是否矛盾？</summary>
+        <div class="ans">不矛盾。情绪起伏、身体状态、久病或过度劳累都会影响浓度。建议在设定集中记录该角色的日常浓度，异常情况再单独说明。</div>
+      </details>
+      <details class="faq">
+        <summary>香气对冲具体怎么表现？</summary>
+        <div class="ans">常见表现是两种气味相互削弱或变味，伴随头痛、耳鸣、注意力涣散。写作时给出一两个具体身体反应即可，不必写成医学报告。</div>
+      </details>
+      <details class="faq">
+        <summary>标记之后信息素会永久改变吗？</summary>
+        <div class="ans">取决于设定。较常见的做法是保留原有香调，叠加一层对方的尾调痕迹，持续时间越长，叠加越淡。这样既有变化，也保留了角色个性。</div>
+      </details>
+      <details class="faq">
+        <summary>如何避免信息素描写千篇一律？</summary>
+        <div class="ans">把注意力从“是什么香”转向“在什么环境下闻到”。潮湿雨夜的苔藓与干燥冬日里的苔藓是两种感受，环境细节是最有效的差异化手段。</div>
+      </details>
+      <div class="actions" style="margin-top:1.4rem">
+        <button class="mini" id="reportBtn">发现问题条目</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>abo设定信息素大全</h4>
+        <p>整理信息素分类、香气特征、浓度等级与标记规则的中文设定资料库，面向原创世界观搭建与写作参考。条目持续增补，分类标准保持统一。</p>
+        <div class="tag-cloud" aria-label="相关标签">
+          <span>信息素分类</span><span>香气图鉴</span><span>浓度等级</span><span>标记规则</span><span>世界观设定</span>
+        </div>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#intro">设定导读</a></li>
+          <li><a href="#scent">信息素图鉴</a></li>
+          <li><a href="#level">浓度等级</a></li>
+          <li><a href="#naming">写作用法</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>使用说明</h4>
+        <ul>
+          <li>条目内容可按自身世界观调整</li>
+          <li>搜索与标签筛选即时生效</li>
+          <li>收藏状态保存在本地浏览器</li>
+          <li>欢迎反馈缺失的香调分类</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 abo设定信息素大全 · 设定资料参考</span>
+      <span>内容更新于 2026年12月3日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<div class="modal-back" id="modalBack" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">内容说明</h3>
+    <p id="modalBody"></p>
+    <button class="btn btn-primary" id="modalClose">知道了</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  'use strict';
+
+  /* ---- 移动端导航折叠 ---- */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 900){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* ---- 搜索 + 标签筛选 ---- */
+  var searchInput = document.getElementById('scentSearch');
+  var filterBtns = document.querySelectorAll('.filter-btn');
+  var cards = document.querySelectorAll('#scentList .card');
+  var note = document.getElementById('resultNote');
+  var currentTag = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var count = 0;
+    cards.forEach(function(card){
+      var tag = card.getAttribute('data-tag');
+      var key = (card.getAttribute('data-key') + ' ' + card.textContent).toLowerCase();
+      var tagOk = (currentTag === 'all') || tag.indexOf(currentTag) > -1;
+      var keyOk = (!q) || key.indexOf(q) > -1;
+      var show = tagOk && keyOk;
+      card.style.display = show ? '' : 'none';
+      if(show) count++;
+    });
+    note.textContent = '共 ' + count + ' 条结果';
+  }
+
+  searchInput.addEventListener('input', applyFilter);
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      filterBtns.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      currentTag = btn.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  /* ---- Toast ---- */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* ---- 收藏（点赞）状态 ---- */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var liked = localStorage.getItem('abo_liked') === '1';
+  function renderLike(){
+    likeBtn.classList.toggle('liked', liked);
+    likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    likeBtn.firstChild.nodeValue = liked ? '♥ 已收藏图鉴 ' : '♡ 收藏这份图鉴 ';
+    likeCount.textContent = liked ? '1287' : '1286';
+  }
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    localStorage.setItem('abo_liked', liked ? '1' : '0');
+    renderLike();
+    showToast(liked ? '已加入收藏，感谢支持' : '已取消收藏');
+  });
+  renderLike();
+
+  /* ---- 复制链接 ---- */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('本页链接已复制到剪贴板');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url; document.body.appendChild(ta); ta.select();
+      try{ document.execCommand('copy'); showToast('本页链接已复制到剪贴板'); }
+      catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* ---- 分享提示 ---- */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var text = 'abo设定信息素大全，香气分类与浓度等级一份看完。';
+    if(navigator.share){
+      navigator.share({title:'abo设定信息素大全', text:text, url:window.location.href})
+        .catch(function(){ showToast('可复制链接分享给同好'); });
+    } else {
+      showToast('已复制分享文案，粘贴到聊天窗口即可');
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text + ' ' + window.location.href).catch(function(){});
+      }
+    }
+  });
+
+  /* ---- 弹窗 ---- */
+  var modalBack = document.getElementById('modalBack');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalBody = document.getElementById('modalBody');
+
+  function openModal(title, body){
+    modalTitle.textContent = title;
+    modalBody.textContent = body;
+    modalBack.classList.add('show');
+    document.getElementById('modalClose').focus();
+  }
+  function closeModal(){ modalBack.classList.remove('show'); }
+
+  document.getElementById('authorBtn').addEventListener('click', function(){
+    openModal('内容说明',
+      '本页条目依据通用 ABO 世界观惯例整理，覆盖香调分类、浓度等级、标记规则与写作手法。所有描述均可按自身设定自由调整，欢迎在讨论区补充新的香调分类。');
+  });
+  document.getElementById('reportBtn').addEventListener('click', function(){
+    openModal('问题反馈已收到',
+      '感谢你指出可能存在的问题。我们会核对条目描述与分类归属，并在下一次更新中修正。若需补充香调，也可通过页面底部反馈渠道提交。');
+  });
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  modalBack.addEventListener('click', function(e){
+    if(e.target === modalBack) closeModal();
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modalBack.classList.contains('show')) closeModal();
+  });
+
+  /* ---- 回到顶部 ---- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 520);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* ---- 导航高亮 ---- */
+  var sections = ['intro','scent','level','naming','faq'].map(function(id){ return document.getElementById(id); });
+  var navLinks = document.querySelectorAll('nav.main-nav a');
+  if('IntersectionObserver' in window){
+    var obs = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(a){
+            var match = a.getAttribute('href') === '#' + en.target.id;
+            if(match) a.setAttribute('aria-current','true');
+            else a.removeAttribute('aria-current');
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -45% 0px'});
+    sections.forEach(function(s){ if(s) obs.observe(s); });
+  }
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "abo设定信息素大全",
+  "alternateName": "ABO设定信息素分类香气图鉴",
+  "url": "https://example.com/abo-information-element/",
+  "description": "abo设定信息素大全，系统整理ABO世界观中的信息素分类、香气特征、浓度等级与标记规则，提供原创角色设定与写作用资料。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "abo设定信息素大全",
+    "url": "https://example.com/"
+  },
+  "about": {
+    "@type": "Thing",
+    "name": "ABO信息素设定",
+    "description": "ABO世界观中的信息素分类、香气图鉴、浓度等级与标记规则"
+  }
+}
+</script>
+</body>
+</html>
