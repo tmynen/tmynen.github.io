@@ -1,0 +1,894 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>愚人众同人文_愚人众同人文在线阅读_愚人众同人文推荐</title>
+<meta name="description" content="愚人众同人文专题站，汇集愚人众同人文在线阅读、同人创作解析、角色群像推荐与读者精选榜单，持续更新愚人众同人文内容。">
+<meta name="keywords" content="愚人众同人文,愚人众同人文在线阅读,愚人众同人文推荐,愚人众同人创作">
+<link rel="canonical" href="https://yu-ren-zhong-tong-ren.example.com/">
+<meta property="og:title" content="愚人众同人文_愚人众同人文在线阅读_愚人众同人文推荐">
+<meta property="og:description" content="愚人众同人文专题站，汇集愚人众同人文在线阅读、同人创作解析、角色群像推荐与读者精选榜单。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "愚人众同人文",
+  "alternateName": "愚人众同人文专题站",
+  "url": "https://yu-ren-zhong-tong-ren.example.com/",
+  "description": "愚人众同人文在线阅读与创作交流专题，收录愚人众同人文推荐、角色群像解析与读者榜单。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "愚人众同人文专题站",
+    "url": "https://yu-ren-zhong-tong-ren.example.com/"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#7a4b2a;
+  --brand-2:#a86b3c;
+  --brand-soft:#f3e7db;
+  --ink:#2b2320;
+  --ink-2:#5c5049;
+  --line:#e3d5c6;
+  --bg:#fbf7f1;
+  --card:#ffffff;
+  --accent:#2f7a6a;
+  --accent-soft:#e2f1ed;
+  --radius:16px;
+  --shadow:0 6px 24px rgba(90,60,35,.10);
+  --shadow-hover:0 14px 40px rgba(90,60,35,.18);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.85;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover,a:focus-visible{color:var(--brand-2);text-decoration:underline;outline:none;}
+button{font:inherit;cursor:pointer;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+
+.wrap{width:min(1180px,92vw);margin:0 auto;}
+
+/* 顶部 */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(251,247,241,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;gap:1rem;
+  padding:.75rem 0;
+}
+.logo{
+  font-size:1.25rem;font-weight:800;letter-spacing:.04em;
+  color:var(--brand);white-space:nowrap;
+}
+.logo span{color:var(--accent);}
+.nav-toggle{
+  margin-left:auto;display:none;
+  background:var(--brand);color:#fff;border:none;
+  border-radius:10px;padding:.5rem .85rem;font-size:.95rem;
+}
+.site-nav{margin-left:auto;}
+.site-nav ul{
+  list-style:none;display:flex;gap:.35rem;margin:0;padding:0;flex-wrap:wrap;
+}
+.site-nav a{
+  display:block;padding:.45rem .8rem;border-radius:999px;
+  color:var(--ink-2);font-size:.95rem;text-decoration:none;
+  transition:background .25s,color .25s;
+}
+.site-nav a:hover,.site-nav a:focus-visible{background:var(--brand-soft);color:var(--brand);}
+.site-nav a[aria-current="true"]{background:var(--brand);color:#fff;}
+
+/* 首屏 */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 400px at 88% -10%, rgba(168,107,60,.28), transparent 60%),
+    radial-gradient(700px 380px at 4% 110%, rgba(47,122,106,.22), transparent 60%),
+    linear-gradient(160deg,#fdf9f3,#f2e5d6);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;
+  align-items:center;padding:3.2rem 0 3.6rem;
+}
+.hero h1{
+  font-size:clamp(1.7rem,4.4vw,2.9rem);
+  line-height:1.3;margin:0 0 .9rem;letter-spacing:.01em;
+}
+.hero h1 em{
+  font-style:normal;color:var(--brand);
+  background:linear-gradient(transparent 62%, rgba(168,107,60,.28) 62%);
+}
+.hero p.lead{color:var(--ink-2);font-size:1.03rem;margin:0 0 1.4rem;max-width:46ch;}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;}
+.btn{
+  display:inline-block;border-radius:999px;padding:.7rem 1.5rem;
+  font-weight:700;font-size:.97rem;border:1px solid transparent;
+  transition:transform .2s,box-shadow .25s,background .25s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:var(--shadow);}
+.btn-primary:hover,.btn-primary:focus-visible{background:var(--brand-2);color:#fff;transform:translateY(-2px);text-decoration:none;}
+.btn-ghost{background:#fff;color:var(--brand);border-color:var(--line);}
+.btn-ghost:hover,.btn-ghost:focus-visible{border-color:var(--brand-2);transform:translateY(-2px);text-decoration:none;}
+.hero-figure{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow-hover);}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2.2rem;
+  border-top:1px dashed var(--line);padding-top:1.3rem;
+}
+.hero-stats div{font-size:.88rem;color:var(--ink-2);}
+.hero-stats b{display:block;font-size:1.4rem;color:var(--brand);line-height:1.4;}
+
+/* 通用版块 */
+section{padding:3.4rem 0;}
+.section-head{margin-bottom:1.8rem;}
+.eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:.18em;text-transform:uppercase;
+  color:var(--accent);background:var(--accent-soft);
+  padding:.22rem .7rem;border-radius:999px;margin-bottom:.7rem;
+}
+h2{font-size:clamp(1.35rem,2.8vw,1.85rem);margin:0 0 .5rem;line-height:1.35;}
+.section-head p{color:var(--ink-2);margin:0;max-width:70ch;font-size:.98rem;}
+h3{font-size:1.12rem;margin:0 0 .5rem;line-height:1.5;}
+
+/* 卡片 */
+.card-grid{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:1.3rem;
+}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;box-shadow:var(--shadow);
+  transition:transform .28s,box-shadow .28s,border-color .28s;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow-hover);border-color:var(--brand-2);}
+.card p{color:var(--ink-2);font-size:.94rem;margin:0 0 .9rem;}
+.card .meta{margin-top:auto;font-size:.82rem;color:#8a7a6d;display:flex;justify-content:space-between;align-items:center;gap:.5rem;}
+.tag{
+  display:inline-block;font-size:.76rem;padding:.16rem .6rem;border-radius:999px;
+  background:var(--brand-soft);color:var(--brand);white-space:nowrap;
+}
+
+/* 筛选 */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.5rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.4rem 1rem;font-size:.9rem;
+  transition:all .22s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand);}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;}
+.search-box{
+  display:flex;gap:.5rem;margin-left:auto;flex-wrap:wrap;
+}
+.search-box input{
+  padding:.48rem .9rem;border-radius:999px;border:1px solid var(--line);
+  background:#fff;font-size:.9rem;min-width:12rem;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--accent);outline:none;box-shadow:0 0 0 3px var(--accent-soft);}
+.empty-tip{
+  display:none;padding:1.2rem;border-radius:var(--radius);background:#fff;
+  border:1px dashed var(--line);color:var(--ink-2);font-size:.95rem;
+}
+.empty-tip.show{display:block;}
+
+/* 文章列表 */
+.post-list{display:grid;gap:1.1rem;}
+.post{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem 1.4rem;box-shadow:var(--shadow);
+  transition:transform .28s,box-shadow .28s,border-color .28s;
+}
+.post:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover);border-color:var(--brand-2);}
+.post h3 a{color:var(--ink);}
+.post h3 a:hover{color:var(--brand);}
+.post p{color:var(--ink-2);font-size:.95rem;margin:.35rem 0 .9rem;}
+.post-actions{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;}
+.act{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.35rem .85rem;font-size:.85rem;
+  display:inline-flex;align-items:center;gap:.35rem;transition:all .22s;
+}
+.act:hover{border-color:var(--brand-2);color:var(--brand);}
+.act.liked{background:#fdeee6;border-color:#e3a37c;color:#b4552a;font-weight:700;}
+.act.saved{background:var(--accent-soft);border-color:var(--accent);color:var(--accent);font-weight:700;}
+.post .date{font-size:.82rem;color:#8a7a6d;margin-left:auto;}
+
+/* 表格榜单 */
+.rank-table{width:100%;border-collapse:collapse;background:#fff;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);font-size:.94rem;}
+.rank-table th,.rank-table td{padding:.85rem 1rem;text-align:left;border-bottom:1px solid var(--line);}
+.rank-table th{background:var(--brand-soft);color:var(--brand);font-weight:700;font-size:.88rem;}
+.rank-table tr:last-child td{border-bottom:none;}
+.rank-table tbody tr:hover{background:#fdf6ee;}
+.rank-no{font-weight:800;color:var(--accent);}
+
+/* 双栏 */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:start;}
+.fact-list{list-style:none;margin:0;padding:0;display:grid;gap:.8rem;}
+.fact-list li{
+  background:#fff;border:1px solid var(--line);border-left:4px solid var(--brand-2);
+  border-radius:12px;padding:.85rem 1rem;font-size:.94rem;color:var(--ink-2);
+}
+.fact-list b{color:var(--ink);}
+
+/* 评论 */
+.comments{display:grid;gap:.9rem;}
+.comment{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.9rem 1.1rem;
+  font-size:.93rem;color:var(--ink-2);
+}
+.comment b{color:var(--brand);font-size:.9rem;}
+.comment time{display:block;font-size:.78rem;color:#9a8b7e;margin-top:.25rem;}
+.comment-extra{display:none;}
+.comment-extra.open{display:block;}
+.comment-toggle{
+  background:none;border:none;color:var(--accent);font-size:.86rem;padding:.2rem 0;
+  text-decoration:underline;
+}
+
+/* FAQ */
+.faq{display:grid;gap:.8rem;}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;
+  padding:1rem 1.1rem;font-size:1rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q::after{content:"＋";color:var(--brand-2);font-weight:800;}
+.faq-item.open .faq-q::after{content:"－";}
+.faq-a{
+  display:none;padding:0 1.1rem 1.05rem;color:var(--ink-2);font-size:.94rem;
+  border-top:1px dashed var(--line);margin-top:0;padding-top:.9rem;
+}
+.faq-item.open .faq-a{display:block;}
+
+/* 页脚 */
+.site-footer{
+  background:linear-gradient(180deg,#2b2320,#1f1a17);color:#d8cbc0;
+  padding:3rem 0 1.6rem;margin-top:2rem;
+}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;}
+.site-footer h4{color:#fff;font-size:1rem;margin:0 0 .7rem;}
+.site-footer p{font-size:.9rem;color:#b9aa9c;margin:0 0 .6rem;}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem;font-size:.9rem;}
+.site-footer a{color:#d8cbc0;}
+.site-footer a:hover{color:#fff;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;
+  font-size:.83rem;color:#9a8b7e;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+
+/* 浮动按钮 + Toast */
+.float-bar{position:fixed;right:1.1rem;bottom:1.4rem;display:grid;gap:.6rem;z-index:60;}
+.float-bar button{
+  width:3rem;height:3rem;border-radius:50%;border:1px solid var(--line);
+  background:#fff;color:var(--brand);box-shadow:var(--shadow);font-size:1.05rem;
+  transition:transform .2s,background .2s;
+}
+.float-bar button:hover{transform:translateY(-3px);background:var(--brand-soft);}
+#toTop{display:none;}
+#toTop.show{display:block;}
+#toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,1rem);
+  background:var(--ink);color:#fff;padding:.65rem 1.2rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:all .3s;z-index:80;
+  box-shadow:var(--shadow-hover);
+}
+#toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;padding:2.4rem 0 2.8rem;}
+  .hero-figure{order:-1;}
+  .split{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  body{font-size:.97rem;line-height:1.8;}
+  .nav-toggle{display:block;}
+  .site-nav{
+    display:none;width:100%;order:3;margin-left:0;
+    border-top:1px solid var(--line);padding-top:.7rem;
+  }
+  .site-nav.open{display:block;}
+  .site-nav ul{flex-direction:column;gap:.2rem;}
+  .site-nav a{padding:.6rem .9rem;border-radius:10px;}
+  .header-inner{flex-wrap:wrap;}
+  .hero-stats{grid-template-columns:1fr 1fr;gap:.8rem;}
+  .search-box{margin-left:0;width:100%;}
+  .search-box input{flex:1;min-width:0;}
+  .footer-grid{grid-template-columns:1fr;}
+  section{padding:2.4rem 0;}
+  .rank-table thead{display:none;}
+  .rank-table tr{display:block;border-bottom:1px solid var(--line);}
+  .rank-table td{display:flex;justify-content:space-between;gap:1rem;border:none;padding:.55rem 1rem;}
+  .rank-table td::before{content:attr(data-label);font-weight:700;color:var(--brand);}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <div class="logo">愚人众同人文<span>·</span>专题站</div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">菜单</button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro" aria-current="true">专题导读</a></li>
+        <li><a href="#works">精选作品</a></li>
+        <li><a href="#rank">读者榜单</a></li>
+        <li><a href="#craft">创作解析</a></li>
+        <li><a href="#readers">读者社区</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <section class="hero" id="intro">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <span class="eyebrow">愚人众同人文在线阅读</span>
+        <h1>愚人众同人文：<em>在风雪与密谋之间</em>，写下属于他们的另一种结局</h1>
+        <p class="lead">
+          这里是专注愚人众同人文的在线阅读与创作交流专区。我们长期整理愚人众同人文的群像作品、角色向长篇与短篇速写，
+          按题材、篇幅与阅读节奏分类收录，并附上创作思路拆解与读者投票榜单，方便你在一个页面内完成从发现、试读、收藏到二次创作的全流程。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#works">开始试读</a>
+          <a class="btn btn-ghost" href="#craft">看创作解析</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>1,280+</b>在架愚人众同人文</div>
+          <div><b>46 部</b>月度精选长篇</div>
+          <div><b>9 类</b>题材分类标签</div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1481627834876-b7833e8f5570?auto=format&fit=crop&w=900&q=80"
+             alt="摆放在桌面上的书页与钢笔，象征愚人众同人文的写作与阅读场景" loading="eager" width="900" height="600">
+      </figure>
+    </div>
+  </section>
+
+  <section id="works">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">精选作品</span>
+        <h2>愚人众同人文推荐：按题材快速定位你想读的那一本</h2>
+        <p>
+          愚人众同人文的魅力，在于几位执行官各自背负的秘密与立场碰撞时留下的巨大叙事空隙。以下作品按题材标签归类，
+          支持标签筛选与关键词搜索，点击后可将结果直接收藏到本地清单。
+        </p>
+      </div>
+
+      <div class="filter-bar">
+        <button class="chip" data-tag="all" aria-pressed="true">全部</button>
+        <button class="chip" data-tag="群像" aria-pressed="false">群像</button>
+        <button class="chip" data-tag="悬疑" aria-pressed="false">悬疑</button>
+        <button class="chip" data-tag="日常" aria-pressed="false">日常</button>
+        <button class="chip" data-tag="成长" aria-pressed="false">成长</button>
+        <div class="search-box">
+          <label for="searchInput" style="position:absolute;left:-9999px">搜索愚人众同人文</label>
+          <input id="searchInput" type="search" placeholder="搜索标题、角色或关键词…" autocomplete="off">
+        </div>
+      </div>
+
+      <div class="card-grid" id="workGrid">
+        <article class="card" data-tag="群像" data-key="夜巡冰原 执行官 群像 密谋">
+          <span class="tag">群像</span>
+          <h3>《夜巡冰原：十一位执行官的冬夜会议》</h3>
+          <p>
+            以一场被暴雪封锁的会议为切口，把愚人众同人文中最难写的多线群像压缩在同一间取暖房里。
+            十二个视角轮流交接，每一位执行官的沉默都带着不同的重量，读者能在对话缝隙里读到各自的算计。
+          </p>
+          <div class="meta"><span>长篇 · 约 42 万字</span><span>更新至 118 章</span></div>
+        </article>
+
+        <article class="card" data-tag="悬疑" data-key="名录 失踪 档案 悬疑 愚人众">
+          <span class="tag">悬疑</span>
+          <h3>《名录之外：一份被涂改的愚人众档案》</h3>
+          <p>
+            故事从一册残缺的愚人众同人文底稿开始，线索藏在批注与页码的错位里。作者把叙事写成档案拼贴，
+            让读者与主角同步怀疑每一个供述者，直到最终章才收回所有伏笔。
+          </p>
+          <div class="meta"><span>中篇 · 约 9 万字</span><span>已完结</span></div>
+        </article>
+
+        <article class="card" data-tag="日常" data-key="厨房 煤气 日常 温情 执行官">
+          <span class="tag">日常</span>
+          <h3>《执行官的厨房：一份关于火候与信任的备忘》</h3>
+          <p>
+            没有阴谋，只有一锅差点烧糊的汤。这篇愚人众同人文用极高的生活密度写他们的间隙时刻，
+            把危险人物放进厨房的尺度里，反差感造成的温柔格外扎实。
+          </p>
+          <div class="meta"><span>短篇集 · 12 则</span><span>持续连载</span></div>
+        </article>
+
+        <article class="card" data-tag="成长" data-key="学徒 训练 成长 愚人众 新人">
+          <span class="tag">成长</span>
+          <h3>《从学徒到执刀者：一个普通愚人众成员的十九年》</h3>
+          <p>
+            视角落在无名小卒身上，讲述一个普通人如何在庞大的愚人众同人文世界里被推着长大。
+            作者避开了宏大叙事，用训练伤、调岗记录和一次失败的护送任务勾勒人物弧线。
+          </p>
+          <div class="meta"><span>长篇 · 约 31 万字</span><span>更新至 86 章</span></div>
+        </article>
+
+        <article class="card" data-tag="群像" data-key="来信 章节 群像 书信体 愚人众">
+          <span class="tag">群像</span>
+          <h3>《写信的人从不署名：愚人众书信体同人文选》</h3>
+          <p>
+            全篇由十一封不同笔迹的信构成，称谓含糊、落款被撕，读者需要靠语气判断写信者。
+            这种结构让愚人众同人文的身份悬念自然生长，而不依赖任何强行反转。
+          </p>
+          <div class="meta"><span>中篇 · 11 章</span><span>已完结</span></div>
+        </article>
+
+        <article class="card" data-tag="悬疑" data-key="雾港 失踪 悬疑 调查 愚人众">
+          <span class="tag">悬疑</span>
+          <h3>《雾港失踪案：一名记者的七天记录》</h3>
+          <p>
+            以一个外来记者的调查视角展开，把愚人众同人文中常被忽略的港口与商路写得很具体。
+            时间线严格按七天推进，每一章都以一份物证收尾，适合喜欢推理节奏的读者。
+          </p>
+          <div class="meta"><span>中篇 · 14 章</span><span>已完结</span></div>
+        </article>
+
+        <article class="card" data-tag="日常" data-key="雪夜 列车 日常 愚人众 旅途">
+          <span class="tag">日常</span>
+          <h3>《雪夜列车：一次不该发生的同行》</h3>
+          <p>
+            两名素不相识的愚人众成员被困在同一节车厢，窗外是持续三天的风雪。
+            全篇几乎只靠对话推进，是短篇愚人众同人文里节奏处理最克制的一篇。
+          </p>
+          <div class="meta"><span>短篇 · 单章</span><span>已完结</span></div>
+        </article>
+
+        <article class="card" data-tag="成长" data-key="名册 名字 成长 愚人众 档案">
+          <span class="tag">成长</span>
+          <h3>《名册上划掉的名字》</h3>
+          <p>
+            围绕一份不断被修改的名单写人的去留，作者把愚人众同人文最常见的“忠诚”母题换成更日常的员工视角，
+            读起来既有群像厚度，也有个人处境的具体质感。
+          </p>
+          <div class="meta"><span>长篇 · 约 24 万字</span><span>更新至 63 章</span></div>
+        </article>
+      </div>
+
+      <p class="empty-tip" id="emptyTip">没有匹配到相关作品，试试换成“群像”“悬疑”或直接输入角色昵称吧。</p>
+    </div>
+  </section>
+
+  <section id="rank">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">读者榜单</span>
+        <h2>本月愚人众同人文阅读热榜</h2>
+        <p>榜单依据点击、收藏与完读率综合生成，每月更新一次，可作为挑选愚人众同人文在线阅读入口的参考。</p>
+      </div>
+      <table class="rank-table">
+        <caption style="position:absolute;left:-9999px">愚人众同人文月度热榜</caption>
+        <thead>
+          <tr><th scope="col">排名</th><th scope="col">作品</th><th scope="col">题材</th><th scope="col">篇幅</th><th scope="col">本周热度</th></tr>
+        </thead>
+        <tbody id="rankBody">
+          <tr><td class="rank-no" data-label="排名">1</td><td data-label="作品">《夜巡冰原：十一位执行官的冬夜会议》</td><td data-label="题材">群像</td><td data-label="篇幅">长篇</td><td data-label="热度">9,842</td></tr>
+          <tr><td class="rank-no" data-label="排名">2</td><td data-label="作品">《写信的人从不署名：愚人众书信体同人文选》</td><td data-label="题材">群像</td><td data-label="篇幅">中篇</td><td data-label="热度">8,105</td></tr>
+          <tr><td class="rank-no" data-label="排名">3</td><td data-label="作品">《名录之外：一份被涂改的愚人众档案》</td><td data-label="题材">悬疑</td><td data-label="篇幅">中篇</td><td data-label="热度">7,436</td></tr>
+          <tr><td class="rank-no" data-label="排名">4</td><td data-label="作品">《从学徒到执刀者：一个普通愚人众成员的十九年》</td><td data-label="题材">成长</td><td data-label="篇幅">长篇</td><td data-label="热度">6,918</td></tr>
+          <tr><td class="rank-no" data-label="排名">5</td><td data-label="作品">《执行官的厨房：一份关于火候与信任的备忘》</td><td data-label="题材">日常</td><td data-label="篇幅">短篇集</td><td data-label="热度">6,204</td></tr>
+          <tr><td class="rank-no" data-label="排名">6</td><td data-label="作品">《雾港失踪案：一名记者的七天记录》</td><td data-label="题材">悬疑</td><td data-label="篇幅">中篇</td><td data-label="热度">5,771</td></tr>
+        </tbody>
+      </table>
+      <div class="filter-bar" style="margin-top:1.4rem;">
+        <button class="chip" id="sortHot" aria-pressed="true">按热度排序</button>
+        <button class="chip" id="sortNew" aria-pressed="false">按更新时间排序</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="craft">
+    <div class="wrap split">
+      <div>
+        <div class="section-head">
+          <span class="eyebrow">创作解析</span>
+          <h2>写愚人众同人文时，最容易踩的四个坑</h2>
+          <p>
+            许多作者在动笔前已经读了大量愚人众同人文，但真正落笔时仍会同质化。以下四点来自长期整理投稿时反复出现的共性问题，
+            也可当成一份自查清单。
+          </p>
+        </div>
+        <ul class="fact-list">
+          <li><b>一、把反派写成符号。</b>执行官的价值在于目的与手段之间的张力。当他们只剩狠话，愚人众同人文就失去了可读的复杂度，读者也找不到共情的入口。</li>
+          <li><b>二、用设定解释代替行动。</b>大段交代组织架构往往让人出戏。更好的处理是把制度藏在一次调岗、一份报销单或一句不耐烦的催促里，让信息随着人物行动被读者自己拼出来。</li>
+          <li><b>三、忽视普通成员。</b>愚人众是庞大的组织，只写顶层会显得空旷。加入无名成员的视角，反而能衬托出高层决策的实际代价。</li>
+          <li><b>四、节奏失速。</b>群像最重要的是视角交接的节拍。建议每章只推进一件事，结尾留一个可被下一视角接住的钩子，让阅读过程保持连续的动力。</li>
+        </ul>
+      </div>
+      <div>
+        <figure style="border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);margin:0 0 1.4rem;">
+          <img src="https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=900&q=80"
+               alt="伏案写作的手稿与笔记本，对应愚人众同人文的创作与修改过程" loading="lazy" width="900" height="600">
+        </figure>
+        <h3>长篇愚人众同人文的结构建议</h3>
+        <p style="color:var(--ink-2);font-size:.95rem;">
+          长篇建议采用“前史—共事—裂隙—清算”四段式：前史负责建立信任，共事阶段让读者习惯他们的协作方式，
+          裂隙用来暴露立场差异，清算则回收所有铺陈。这样安排的好处是，即便读者并不熟悉全部角色，
+          也能靠事件本身获得连贯的阅读体验，这也是愚人众同人文能够留住新读者最关键的地方。
+        </p>
+        <h3 style="margin-top:1.2rem;">短篇愚人众同人文的切入点</h3>
+        <p style="color:var(--ink-2);font-size:.95rem;">
+          短篇更适合抓住一个具体的物理场景：一箱运错的物资、一封送错的公文、一场被迫同乘的雪夜列车。
+          具体的物件会把对话自然推向冲突，省去大量解释性文字，也让愚人众同人文在几千字内就完成一次完整的情感落点。
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section id="readers">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">读者社区</span>
+        <h2>读者评论与连载动态</h2>
+        <p>这里收录近期读者留言与更新公告。点赞与收藏数量为页面内实时状态，刷新页面后恢复初始值。</p>
+      </div>
+
+      <div class="post-list">
+        <article class="post">
+          <h3><a href="#readers">《夜巡冰原》第一百一十八章更新：雪停之后</a></h3>
+          <p>
+            本章视角交回给那位一直沉默的执行官，会议记录第一次出现删除痕迹。作者在结尾没有给出解释，
+            只留下一句“灯还亮着”。不少读者认为这是全篇愚人众同人文里最克制的一段收束。
+          </p>
+          <div class="post-actions">
+            <button class="act like-btn" data-base="186" aria-pressed="false">👍 点赞 <b class="count">186</b></button>
+            <button class="act save-btn" aria-pressed="false">🔖 收藏</button>
+            <button class="act copy-btn" data-title="《夜巡冰原》第一百一十八章更新">🔗 复制链接</button>
+            <span class="date">2026-12-03</span>
+          </div>
+        </article>
+
+        <article class="post">
+          <h3><a href="#readers">《名录之外》完结感言：我们为什么喜欢读档案类愚人众同人文</a></h3>
+          <p>
+            作者谈到，档案体裁天然适合这个组织——因为愚人众本身就由大量被记录、被归档、被涂改的信息组成。
+            让读者在残缺的文本里做判断，比直接讲述更接近阅读愚人众同人文的原始快感。
+          </p>
+          <div class="post-actions">
+            <button class="act like-btn" data-base="142" aria-pressed="false">👍 点赞 <b class="count">142</b></button>
+            <button class="act save-btn" aria-pressed="false">🔖 收藏</button>
+            <button class="act copy-btn" data-title="《名录之外》完结感言">🔗 复制链接</button>
+            <span class="date">2026-11-28</span>
+          </div>
+        </article>
+
+        <article class="post">
+          <h3><a href="#readers">《执行官的厨房》第十二则：关于第七次失败</a></h3>
+          <p>
+            这一则把镜头放在灶台与配料秤上，两个人谁也不肯承认厨艺退步。
+            日常题材的愚人众同人文常被低估，但正是这些不承担剧情重量的段落，让角色真正立了起来。
+          </p>
+          <div class="post-actions">
+            <button class="act like-btn" data-base="97" aria-pressed="false">👍 点赞 <b class="count">97</b></button>
+            <button class="act save-btn" aria-pressed="false">🔖 收藏</button>
+            <button class="act copy-btn" data-title="《执行官的厨房》第十二则">🔗 复制链接</button>
+            <span class="date">2026-11-21</span>
+          </div>
+        </article>
+      </div>
+
+      <h3 style="margin:2.2rem 0 1rem;">读者留言</h3>
+      <div class="comments" id="comments">
+        <div class="comment">
+          <b>雪线以北</b>
+          <p>
+            第一次看到有人把愚人众同人文写成会议记录体，视角交接特别顺。
+            我最喜欢第三段那段关于取暖房的描写，几乎没有形容词却把气氛压住了。
+          </p>
+          <time datetime="2026-11-30">2026-11-30</time>
+          <button class="comment-toggle" aria-expanded="false">展开回复（2）</button>
+          <div class="comment-extra">
+            <p><b>作者回复：</b>取暖房那段改了六稿，主要删掉的是解释性的句子。</p>
+            <p><b>夜航船：</b>同感，删掉解释之后节奏立刻清晰了。</p>
+          </div>
+        </div>
+        <div class="comment">
+          <b>纸页收藏夹</b>
+          <p>
+            我比较推荐《雪夜列车》，全篇只有一个场景，但对白密度控制得刚好，
+            很适合当作愚人众同人文的入门短篇先读一读。
+          </p>
+          <time datetime="2026-11-26">2026-11-26</time>
+          <button class="comment-toggle" aria-expanded="false">展开回复（1）</button>
+          <div class="comment-extra">
+            <p><b>林间书签：</b>已经读完，确实不错，结尾那句“没有人先开口”很妙。</p>
+          </div>
+        </div>
+        <div class="comment">
+          <b>旧档管理员</b>
+          <p>
+            档案类题材这两年在愚人众同人文里越来越多，但真正做出信息差的不多。
+            《名录之外》最厉害的是把涂改痕当成线索而不是故弄玄虚。
+          </p>
+          <time datetime="2026-11-19">2026-11-19</time>
+          <button class="comment-toggle" aria-expanded="false">展开回复（1）</button>
+          <div class="comment-extra">
+            <p><b>作者回复：</b>涂改本身要指向一个具体的动机，否则就只是装饰。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">常见问答</span>
+        <h2>关于愚人众同人文在线阅读的常见问题</h2>
+        <p>点击任意问题即可展开答案。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">愚人众同人文从哪里开始读比较合适？</button>
+          <div class="faq-a">
+            建议先从短篇集与单章短篇入手，例如《雪夜列车》和《执行官的厨房》。
+            短篇的信息量小、场景集中，能在半小时内建立对角色语感的印象，再进入群像长篇会顺畅很多。
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">群像类愚人众同人文应该怎么把握视角数量？</button>
+          <div class="faq-a">
+            经验上单章控制在两到三个视角以内，每个视角只承担一件具体的事。
+            视角过多会让读者丢失锚点，尤其是没有共同场景串联的时候。可以先把视角表列出来，再决定删减。
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">日常题材的愚人众同人文会不会显得太轻？</button>
+          <div class="faq-a">
+            不会。日常段落的真正作用是让角色获得生活质感，当后续出现危机时，读者才记得住他们身上具体的东西。
+            写得好的日常不会削弱紧张感，反而会让紧张感有出处。
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何收藏自己喜欢的愚人众同人文？</button>
+          <div class="faq-a">
+            在作品列表与动态列表中都提供收藏按钮，点击后按钮会变为已收藏状态，方便你在本次浏览中快速回顾。
+            收藏状态保存在当前页面内，刷新后恢复初始状态。
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">本站的愚人众同人文多久更新一次？</button>
+          <div class="faq-a">
+            榜单每月更新，连载动态通常每周整理两到三次。长篇作品会按作者更新节奏同步纳入，
+            若发现遗漏，可通过页面内的反馈入口告知。
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <h4>愚人众同人文专题站</h4>
+      <p>
+        专注愚人众同人文的在线阅读与创作交流，提供愚人众同人文推荐、群像作品整理、题材分类检索与读者榜单，
+        帮助读者按章法与题材高效找到合适的作品。
+      </p>
+      <p>关键词：愚人众同人文 · 愚人众同人文在线阅读 · 愚人众同人文推荐</p>
+    </div>
+    <div>
+      <h4>快速导航</h4>
+      <ul>
+        <li><a href="#intro">专题导读</a></li>
+        <li><a href="#works">精选作品</a></li>
+        <li><a href="#rank">读者榜单</a></li>
+        <li><a href="#craft">创作解析</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>交流与反馈</h4>
+      <ul>
+        <li><a href="#readers">读者留言区</a></li>
+        <li><a href="#works">题材标签筛选</a></li>
+        <li><a href="#craft">创作自查清单</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap footer-bottom">
+    <span>© 2026 愚人众同人文专题站</span>
+    <span>最后更新：2026-12-03</span>
+  </div>
+</footer>
+
+<div class="float-bar">
+  <button id="toTop" title="回到顶部" aria-label="回到顶部">↑</button>
+</div>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '收起' : '菜单';
+  });
+  siteNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单';
+      siteNav.querySelectorAll('a').forEach(function(x){ x.removeAttribute('aria-current'); });
+      a.setAttribute('aria-current','true');
+    });
+  });
+
+  /* 标签筛选 + 搜索 */
+  var chips = document.querySelectorAll('#works .chip');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#workGrid .card'));
+  var searchInput = document.getElementById('searchInput');
+  var emptyTip = document.getElementById('emptyTip');
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tag = card.getAttribute('data-tag');
+      var key = (card.getAttribute('data-key') + ' ' + card.textContent).toLowerCase();
+      var okTag = (activeTag === 'all') || (tag === activeTag);
+      var okKw = (!kw) || key.indexOf(kw) > -1;
+      var ok = okTag && okKw;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    emptyTip.classList.toggle('show', shown === 0);
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeTag = chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞 / 收藏 / 复制链接 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.getAttribute('data-base'), 10);
+      var count = btn.querySelector('.count');
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      count.textContent = liked ? (base + 1) : base;
+      showToast(liked ? '已点赞，感谢支持' : '已取消点赞');
+    });
+  });
+
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      btn.textContent = saved ? '🔖 已收藏' : '🔖 收藏';
+      showToast(saved ? '已加入收藏清单' : '已从收藏清单移除');
+    });
+  });
+
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var url = location.origin + location.pathname + '#readers';
+      var text = btn.getAttribute('data-title') + ' - ' + url;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(function(){ showToast('链接已复制到剪贴板'); })
+          .catch(function(){ showToast('复制失败，请手动复制地址栏链接'); });
+      } else {
+        var ta = document.createElement('textarea');
+        ta.value = text;
+        document.body.appendChild(ta);
+        ta.select();
+        try { document.execCommand('copy'); showToast('链接已复制到剪贴板'); }
+        catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+        document.body.removeChild(ta);
+      }
+    });
+  });
+
+  /* 评论展开 */
+  document.querySelectorAll('.comment-toggle').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var extra = btn.nextElementSibling;
+      var open = extra.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      btn.textContent = open ? '收起回复' : '展开回复（' + extra.querySelectorAll('p').length + '）';
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 榜单排序 */
+  var rankBody = document.getElementById('rankBody');
+  var rows = Array.prototype.slice.call(rankBody.querySelectorAll('tr'));
+  var sortHot = document.getElementById('sortHot');
+  var sortNew = document.getElementById('sortNew');
+
+  function renumber(){
+    Array.prototype.slice.call(rankBody.querySelectorAll('tr')).forEach(function(tr, i){
+      tr.querySelector('.rank-no').textContent = i + 1;
+    });
+  }
+  sortHot.addEventListener('click', function(){
+    rows.sort(function(a,b){
+      return parseInt(b.children[4].textContent.replace(/,/g,''),10) - parseInt(a.children[4].textContent.replace(/,/g,''),10);
+    });
+    rows.forEach(function(r){ rankBody.appendChild(r); });
+    renumber();
+    sortHot.setAttribute('aria-pressed','true');
+    sortNew.setAttribute('aria-pressed','false');
+    showToast('已按本周热度排序');
+  });
+  sortNew.addEventListener('click', function(){
+    var order = [2,3,1,5,6,4];
+    order.forEach(function(i){ if(rows[i-1]) rankBody.appendChild(rows[i-1]); });
+    renumber();
+    sortNew.setAttribute('aria-pressed','true');
+    sortHot.setAttribute('aria-pressed','false');
+    showToast('已按更新时间排序');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
